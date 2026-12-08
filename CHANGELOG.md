@@ -2,6 +2,12 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+## [5.26.0](https://github.com/JetBrains/icons/compare/v5.25.0...v5.26.0) (2026-12-08)
+
+### Features
+
+- Refresh agent and external link icons ([66447c1](https://github.com/JetBrains/icons/commit/66447c18cf40c46c7d028cdee8843f55c6587bb5))
+
 ## [5.25.0](https://github.com/JetBrains/icons/compare/v5.23.4...v5.25.0) (2026-11-19)
 
 ### Features
