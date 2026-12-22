@@ -1,10 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16">
-  <g fill="none" fill-rule="evenodd">
-    <polygon fill="#9AA7B0" fill-opacity=".8" points="1 15 15 15 15 12 1 12" />
-    <polygon fill="#9AA7B0" fill-opacity=".8" points="1 4 15 4 15 1 1 1" />
-    <polygon fill="#40B6E0" points="4.5 4.379 2 7 4 7 4 12 5 12 5 7 7 7" />
-    <polygon fill="#40B6E0" points="11.5 4.379 9 7 11 7 11 8 12 8 12 7 14 7" />
-    <polygon fill="#40B6E0" points="11 10 12 10 12 9 11 9" />
-    <polygon fill="#40B6E0" points="11 12 12 12 12 11 11 11" />
-  </g>
+<svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <path d="M6.5 14.375H4.6C4.34141 14.375 4.09342 14.2723 3.91057 14.0894C3.72772 13.9066 3.625 13.6586 3.625 13.4V5.25L7.25 1.625H11.4C11.6586 1.625 11.9066 1.72772 12.0894 1.91057C12.2723 2.09342 12.375 2.34141 12.375 2.6V6.4M3.8 5.3H6.35C6.46819 5.3 6.58522 5.27672 6.69442 5.23149C6.80361 5.18626 6.90282 5.11997 6.9864 5.0364C7.06997 4.95282 7.13626 4.85361 7.18149 4.74442C7.22672 4.63522 7.25 4.51819 7.25 4.4V1.75" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" stroke="#5E6879" />
+  <path d="M10.98 9.06006V10.2921M8.604 12.0521V10.9961H13.356V12.0521" stroke-width="0.924" stroke-linecap="round" stroke-linejoin="round" stroke="#2864AB" />
+  <path d="M9.88005 7.30029H12.0801V9.50029H9.88005V7.30029ZM7.68005 12.1402H9.61605V14.3402H7.68005V12.1402ZM12.3441 12.1402H14.2801V14.3402H12.3441V12.1402Z" fill="#2864AB" />
 </svg>
